@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-11-28T07:01:35.635987+00:00",
+  "atualizado_em_utc": "2026-11-28T19:44:35.761315+00:00",
   "total_encontrados": 401,
   "total_https": 304,
-  "total_aprovados": 216,
-  "total_removidos_por_teste": 88,
+  "total_aprovados": 219,
+  "total_removidos_por_teste": 85,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -394,6 +394,12 @@
       "url": "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8"
     },
     {
+      "nome": "Petlovers TV (720p)",
+      "tvg-name": "Petlovers TV (720p)",
+      "categoria": "Entertainment",
+      "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8"
+    },
+    {
       "nome": "Pluto TV Canal UOL (720p)",
       "tvg-name": "Pluto TV Canal UOL (720p)",
       "categoria": "Entertainment",
@@ -584,6 +590,12 @@
       "tvg-name": "TV Aldeia (720p)",
       "categoria": "General",
       "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8"
+    },
+    {
+      "nome": "TV Alianca Catarinense (720p)",
+      "tvg-name": "TV Alianca Catarinense (720p)",
+      "categoria": "General",
+      "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8"
     },
     {
       "nome": "TV Alternativa (410p)",
@@ -1010,6 +1022,12 @@
       "tvg-name": "Times Brasil (720p)",
       "categoria": "News",
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
+    },
+    {
+      "nome": "TV A Folha (720p)",
+      "tvg-name": "TV A Folha (720p)",
+      "categoria": "News",
+      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
     },
     {
       "nome": "TV Brusque (720p)",
