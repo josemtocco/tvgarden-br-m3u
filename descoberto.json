@@ -1,10 +1,10 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-11-28T19:44:35.761315+00:00",
-  "total_encontrados": 401,
-  "total_https": 304,
-  "total_aprovados": 219,
+  "atualizado_em_utc": "2026-11-29T06:32:19.976110+00:00",
+  "total_encontrados": 402,
+  "total_https": 305,
+  "total_aprovados": 220,
   "total_removidos_por_teste": 85,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
@@ -610,6 +610,12 @@
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
     },
     {
+      "nome": "TV Brasil Oeste (720p)",
+      "tvg-name": "TV Brasil Oeste (720p)",
+      "categoria": "General",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+    },
+    {
       "nome": "TV BRICS Portuguese (1080p)",
       "tvg-name": "TV BRICS Portuguese (1080p)",
       "categoria": "General",
@@ -620,6 +626,12 @@
       "tvg-name": "TV CAJUI WEB (720p)",
       "categoria": "General",
       "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8"
+    },
+    {
+      "nome": "TV Caravelas (1080p)",
+      "tvg-name": "TV Caravelas (1080p)",
+      "categoria": "General",
+      "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
     },
     {
       "nome": "TV Comunitaria (360p)",
@@ -1022,12 +1034,6 @@
       "tvg-name": "Times Brasil (720p)",
       "categoria": "News",
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-    },
-    {
-      "nome": "TV A Folha (720p)",
-      "tvg-name": "TV A Folha (720p)",
-      "categoria": "News",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
     },
     {
       "nome": "TV Brusque (720p)",
