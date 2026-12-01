@@ -1,7 +1,7 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-11-30T07:13:18.639164+00:00",
+  "atualizado_em_utc": "2026-12-01T01:30:21.445569+00:00",
   "total_encontrados": 402,
   "total_https": 305,
   "total_aprovados": 219,
@@ -466,12 +466,6 @@
       "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8"
     },
     {
-      "nome": "Araruna TV (614p)",
-      "tvg-name": "Araruna TV (614p)",
-      "categoria": "General",
-      "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-    },
-    {
       "nome": "Canal UOL (1080p)",
       "tvg-name": "Canal UOL (1080p)",
       "categoria": "General",
@@ -544,12 +538,6 @@
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
     },
     {
-      "nome": "Rede Brasil (1080p)",
-      "tvg-name": "Rede Brasil (1080p)",
-      "categoria": "General",
-      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
-    },
-    {
       "nome": "Rede SPTV (360p)",
       "tvg-name": "Rede SPTV (360p)",
       "categoria": "General",
@@ -604,10 +592,10 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
+      "nome": "TV Arapuan (720p)",
+      "tvg-name": "TV Arapuan (720p)",
       "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -1336,6 +1324,12 @@
       "url": "https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8"
     },
     {
+      "nome": "SIC TV (720p)",
+      "tvg-name": "SIC TV (720p)",
+      "categoria": "Undefined",
+      "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8"
+    },
+    {
       "nome": "TV A Critica (1080p)",
       "tvg-name": "TV A Critica (1080p)",
       "categoria": "Undefined",
@@ -1358,6 +1352,12 @@
       "tvg-name": "TV Guara (720p) [Not 24/7]",
       "categoria": "Undefined",
       "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+    },
+    {
+      "nome": "TV Sul Bahia (320p)",
+      "tvg-name": "TV Sul Bahia (320p)",
+      "categoria": "Undefined",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
     },
     {
       "nome": "TV Vila Real (720p)",
