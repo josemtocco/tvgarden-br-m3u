@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-01T01:30:21.445569+00:00",
-  "total_encontrados": 402,
-  "total_https": 305,
-  "total_aprovados": 219,
-  "total_removidos_por_teste": 86,
+  "atualizado_em_utc": "2026-12-02T01:43:53.934491+00:00",
+  "total_encontrados": 388,
+  "total_https": 291,
+  "total_aprovados": 224,
+  "total_removidos_por_teste": 67,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -424,6 +424,12 @@
       "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8"
     },
     {
+      "nome": "TV Mega Brejo (1080i)",
+      "tvg-name": "TV Mega Brejo (1080i)",
+      "categoria": "Entertainment",
+      "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
+    },
+    {
       "nome": "TV+Pet",
       "tvg-name": "TV+Pet",
       "categoria": "Entertainment",
@@ -464,6 +470,12 @@
       "tvg-name": "Adesso TV (720p)",
       "categoria": "General",
       "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8"
+    },
+    {
+      "nome": "Araruna TV (614p)",
+      "tvg-name": "Araruna TV (614p)",
+      "categoria": "General",
+      "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
     },
     {
       "nome": "Canal UOL (1080p)",
@@ -508,10 +520,10 @@
       "url": "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
     },
     {
-      "nome": "Cultura Fast (720p)",
-      "tvg-name": "Cultura Fast (720p)",
+      "nome": "Demais TV (720p)",
+      "tvg-name": "Demais TV (720p)",
       "categoria": "General",
-      "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
+      "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
     },
     {
       "nome": "EUTV (720p)",
@@ -536,6 +548,12 @@
       "tvg-name": "RBATV (720p)",
       "categoria": "General",
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
+    },
+    {
+      "nome": "Rede Brasil (1080p)",
+      "tvg-name": "Rede Brasil (1080p)",
+      "categoria": "General",
+      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
     },
     {
       "nome": "Rede SPTV (360p)",
@@ -1292,6 +1310,18 @@
       "tvg-name": "Amazon Sat (1080p)",
       "categoria": "Undefined",
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+    },
+    {
+      "nome": "Boas Novas (1080p)",
+      "tvg-name": "Boas Novas (1080p)",
+      "categoria": "Undefined",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
+    },
+    {
+      "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "categoria": "Undefined",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
     },
     {
       "nome": "L!ke (1080p)",
