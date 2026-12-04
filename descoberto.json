@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-04T07:38:27.333941+00:00",
+  "atualizado_em_utc": "2026-12-04T20:31:06.755472+00:00",
   "total_encontrados": 388,
   "total_https": 291,
-  "total_aprovados": 219,
-  "total_removidos_por_teste": 72,
+  "total_aprovados": 222,
+  "total_removidos_por_teste": 69,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -38,6 +38,7 @@
     "Family",
     "General",
     "Kids",
+    "Legislative",
     "Lifestyle",
     "Movies",
     "Music",
@@ -561,12 +562,6 @@
       "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8"
     },
     {
-      "nome": "Rede TV! Mais (720p)",
-      "tvg-name": "Rede TV! Mais (720p)",
-      "categoria": "General",
-      "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8"
-    },
-    {
       "nome": "RedeTV! Parana (1080p)",
       "tvg-name": "RedeTV! Parana (1080p)",
       "categoria": "General",
@@ -583,6 +578,12 @@
       "tvg-name": "SOU TV (720p)",
       "categoria": "General",
       "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
+    },
+    {
+      "nome": "TELE 6 (1080p)",
+      "tvg-name": "TELE 6 (1080p)",
+      "categoria": "General",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
     },
     {
       "nome": "TV Aldeia (720p)",
@@ -603,10 +604,10 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
+      "nome": "TV Arapuan (720p)",
+      "tvg-name": "TV Arapuan (720p)",
       "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -781,6 +782,12 @@
       "tvg-name": "Turma da Monica (720p)",
       "categoria": "Kids",
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
+    },
+    {
+      "nome": "TV Camara (Brazil) (1080p)",
+      "tvg-name": "TV Camara (Brazil) (1080p)",
+      "categoria": "Legislative",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
     {
       "nome": "Pluto TV Cozinha",
@@ -1033,6 +1040,12 @@
       "tvg-name": "TV Brusque (720p)",
       "categoria": "News",
       "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
+    },
+    {
+      "nome": "TV Sim Cachoeiro (720p)",
+      "tvg-name": "TV Sim Cachoeiro (720p)",
+      "categoria": "News",
+      "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
     },
     {
       "nome": "TV Sim Sao Mateus (720p)",
@@ -1357,6 +1370,12 @@
       "tvg-name": "TV Guara (720p) [Not 24/7]",
       "categoria": "Undefined",
       "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+    },
+    {
+      "nome": "TV Sul Bahia (320p)",
+      "tvg-name": "TV Sul Bahia (320p)",
+      "categoria": "Undefined",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
     },
     {
       "nome": "TV Vila Real (720p)",
