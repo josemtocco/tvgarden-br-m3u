@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-04T20:31:06.755472+00:00",
+  "atualizado_em_utc": "2026-12-05T06:52:48.238099+00:00",
   "total_encontrados": 388,
   "total_https": 291,
-  "total_aprovados": 222,
-  "total_removidos_por_teste": 69,
+  "total_aprovados": 223,
+  "total_removidos_por_teste": 68,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -418,8 +418,8 @@
       "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8"
     },
     {
-      "nome": "TV Mega Brejo (1080i)",
-      "tvg-name": "TV Mega Brejo (1080i)",
+      "nome": "TV Mega Brejo HD (1080i)",
+      "tvg-name": "TV Mega Brejo HD (1080i)",
       "categoria": "Entertainment",
       "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
     },
@@ -608,6 +608,12 @@
       "tvg-name": "TV Arapuan (720p)",
       "categoria": "General",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+    },
+    {
+      "nome": "TV Brasil Oeste (720p)",
+      "tvg-name": "TV Brasil Oeste (720p)",
+      "categoria": "General",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -934,6 +940,12 @@
       "url": "https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8"
     },
     {
+      "nome": "KpopTV Play (720p)",
+      "tvg-name": "KpopTV Play (720p)",
+      "categoria": "Music",
+      "url": "https://live.kpoptv.top/cdn/index.m3u8"
+    },
+    {
       "nome": "Lamore Rock Show WebTV (720p)",
       "tvg-name": "Lamore Rock Show WebTV (720p)",
       "categoria": "Music",
@@ -1028,12 +1040,6 @@
       "tvg-name": "Times Brasil (720p)",
       "categoria": "News",
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-    },
-    {
-      "nome": "TV A Folha (720p)",
-      "tvg-name": "TV A Folha (720p)",
-      "categoria": "News",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
     },
     {
       "nome": "TV Brusque (720p)",
