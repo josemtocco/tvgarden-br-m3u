@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-08T17:54:45.208564+00:00",
+  "atualizado_em_utc": "2026-12-09T03:29:04.783043+00:00",
   "total_encontrados": 382,
   "total_https": 285,
-  "total_aprovados": 221,
-  "total_removidos_por_teste": 64,
+  "total_aprovados": 218,
+  "total_removidos_por_teste": 67,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -194,12 +194,6 @@
       "tvg-name": "Bem Mais TV (1080p)",
       "categoria": "Culture;Education",
       "url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8"
-    },
-    {
-      "nome": "TVE RS (1080p)",
-      "tvg-name": "TVE RS (1080p)",
-      "categoria": "Culture;Education",
-      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
     },
     {
       "nome": "Unisul TV (720p)",
@@ -526,10 +520,10 @@
       "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
     },
     {
-      "nome": "EUTV (720p)",
-      "tvg-name": "EUTV (720p)",
+      "nome": "EUTV (1080p)",
+      "tvg-name": "EUTV (1080p)",
       "categoria": "General",
-      "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+      "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8"
     },
     {
       "nome": "Fala Litoral (480p)",
@@ -574,22 +568,10 @@
       "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
     },
     {
-      "nome": "SBT Interior (720p)",
-      "tvg-name": "SBT Interior (720p)",
-      "categoria": "General",
-      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
-    },
-    {
       "nome": "SOU TV (720p)",
       "tvg-name": "SOU TV (720p)",
       "categoria": "General",
       "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
-    },
-    {
-      "nome": "TELE 6 (1080p)",
-      "tvg-name": "TELE 6 (1080p)",
-      "categoria": "General",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
     },
     {
       "nome": "TV Aldeia (720p)",
@@ -1042,6 +1024,12 @@
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
     },
     {
+      "nome": "TV A Folha (720p)",
+      "tvg-name": "TV A Folha (720p)",
+      "categoria": "News",
+      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
+    },
+    {
       "nome": "TV Brusque (720p)",
       "tvg-name": "TV Brusque (720p)",
       "categoria": "News",
@@ -1322,12 +1310,6 @@
       "tvg-name": "Rede Meio Norte (720p)",
       "categoria": "Undefined",
       "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
-    },
-    {
-      "nome": "SBT Nacional (1080p)",
-      "tvg-name": "SBT Nacional (1080p)",
-      "categoria": "Undefined",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
     },
     {
       "nome": "SBT Nova Mutum (818p)",
