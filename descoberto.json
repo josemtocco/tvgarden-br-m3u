@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-11T09:00:12.444591+00:00",
-  "total_encontrados": 382,
-  "total_https": 285,
-  "total_aprovados": 217,
-  "total_removidos_por_teste": 68,
+  "atualizado_em_utc": "2026-12-12T05:31:03.542393+00:00",
+  "total_encontrados": 383,
+  "total_https": 286,
+  "total_aprovados": 215,
+  "total_removidos_por_teste": 71,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -226,6 +226,12 @@
       "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8"
     },
     {
+      "nome": "NatureTime BR (720p)",
+      "tvg-name": "NatureTime BR (720p)",
+      "categoria": "Documentary",
+      "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8"
+    },
+    {
       "nome": "Pluto TV Animais",
       "tvg-name": "Pluto TV Animais",
       "categoria": "Documentary",
@@ -332,6 +338,12 @@
       "tvg-name": "Conecta Mais TV (720p)",
       "categoria": "Entertainment",
       "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8"
+    },
+    {
+      "nome": "ElyTV (360p)",
+      "tvg-name": "ElyTV (360p)",
+      "categoria": "Entertainment",
+      "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8"
     },
     {
       "nome": "Loading (720p)",
@@ -532,12 +544,6 @@
       "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8"
     },
     {
-      "nome": "O Dia TV (450p)",
-      "tvg-name": "O Dia TV (450p)",
-      "categoria": "General",
-      "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
-    },
-    {
       "nome": "RBATV (720p)",
       "tvg-name": "RBATV (720p)",
       "categoria": "General",
@@ -598,18 +604,6 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
-      "nome": "TV Arapuan (720p)",
-      "tvg-name": "TV Arapuan (720p)",
-      "categoria": "General",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-    },
-    {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
-      "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-    },
-    {
       "nome": "TV BRICS Portuguese (1080p)",
       "tvg-name": "TV BRICS Portuguese (1080p)",
       "categoria": "General",
@@ -656,12 +650,6 @@
       "tvg-name": "TV Marajoara (720p)",
       "categoria": "General",
       "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
-    },
-    {
-      "nome": "TV Metropole (720p) [Not 24/7]",
-      "tvg-name": "TV Metropole (720p) [Not 24/7]",
-      "categoria": "General",
-      "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
     },
     {
       "nome": "TV Passo Fundo (720p)",
@@ -1036,10 +1024,10 @@
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
     },
     {
-      "nome": "TV Sim Sao Mateus (720p)",
-      "tvg-name": "TV Sim Sao Mateus (720p)",
+      "nome": "TV Brusque (720p)",
+      "tvg-name": "TV Brusque (720p)",
       "categoria": "News",
-      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8"
+      "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
     },
     {
       "nome": "TVideoNews (720p) [Not 24/7]",
@@ -1288,6 +1276,12 @@
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
     },
     {
+      "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "categoria": "Undefined",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
+    },
+    {
       "nome": "L!ke (1080p)",
       "tvg-name": "L!ke (1080p)",
       "categoria": "Undefined",
@@ -1340,12 +1334,6 @@
       "tvg-name": "TV Guara (720p) [Not 24/7]",
       "categoria": "Undefined",
       "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
-    },
-    {
-      "nome": "TV Sul Bahia (320p)",
-      "tvg-name": "TV Sul Bahia (320p)",
-      "categoria": "Undefined",
-      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
     },
     {
       "nome": "TV Vila Real (720p)",
