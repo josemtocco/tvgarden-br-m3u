@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-13T12:33:21.015498+00:00",
+  "atualizado_em_utc": "2026-12-14T07:31:05.123660+00:00",
   "total_encontrados": 382,
   "total_https": 285,
-  "total_aprovados": 219,
-  "total_removidos_por_teste": 66,
+  "total_aprovados": 216,
+  "total_removidos_por_teste": 69,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -25,7 +25,6 @@
     "Cooking;Lifestyle",
     "Culture",
     "Culture;Education",
-    "Culture;Education;Public",
     "Culture;News",
     "Documentary",
     "Documentary;Series",
@@ -33,12 +32,10 @@
     "Education;General",
     "Entertainment",
     "Entertainment;General",
-    "Entertainment;General;Movies;Music",
     "Entertainment;News",
     "Family",
     "General",
     "Kids",
-    "Legislative",
     "Lifestyle",
     "Movies",
     "Music",
@@ -206,12 +203,6 @@
       "tvg-name": "Unisul TV (720p)",
       "categoria": "Culture;Education",
       "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token="
-    },
-    {
-      "nome": "TV UFOP (1080p)",
-      "tvg-name": "TV UFOP (1080p)",
-      "categoria": "Culture;Education;Public",
-      "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
     },
     {
       "nome": "STZ TV (1080p)",
@@ -448,12 +439,6 @@
       "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
     },
     {
-      "nome": "+MaisUm (720p)",
-      "tvg-name": "+MaisUm (720p)",
-      "categoria": "Entertainment;General;Movies;Music",
-      "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
-    },
-    {
       "nome": "TV Zoom (720p)",
       "tvg-name": "TV Zoom (720p)",
       "categoria": "Entertainment;News",
@@ -544,6 +529,12 @@
       "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8"
     },
     {
+      "nome": "O Dia TV (450p)",
+      "tvg-name": "O Dia TV (450p)",
+      "categoria": "General",
+      "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
+    },
+    {
       "nome": "RBATV (720p)",
       "tvg-name": "RBATV (720p)",
       "categoria": "General",
@@ -586,12 +577,6 @@
       "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
     },
     {
-      "nome": "TELE 6 (1080p)",
-      "tvg-name": "TELE 6 (1080p)",
-      "categoria": "General",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-    },
-    {
       "nome": "TV Aldeia (720p)",
       "tvg-name": "TV Aldeia (720p)",
       "categoria": "General",
@@ -608,6 +593,12 @@
       "tvg-name": "TV Alternativa (410p)",
       "categoria": "General",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+    },
+    {
+      "nome": "TV Brasil Oeste (720p)",
+      "tvg-name": "TV Brasil Oeste (720p)",
+      "categoria": "General",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -656,12 +647,6 @@
       "tvg-name": "TV Marajoara (720p)",
       "categoria": "General",
       "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
-    },
-    {
-      "nome": "TV Metropole (720p) [Not 24/7]",
-      "tvg-name": "TV Metropole (720p) [Not 24/7]",
-      "categoria": "General",
-      "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
     },
     {
       "nome": "TV Passo Fundo (720p)",
@@ -788,12 +773,6 @@
       "tvg-name": "Turma da Monica (720p)",
       "categoria": "Kids",
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
-    },
-    {
-      "nome": "TV Camara (Brazil) (1080p)",
-      "tvg-name": "TV Camara (Brazil) (1080p)",
-      "categoria": "Legislative",
-      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
     {
       "nome": "Pluto TV Cozinha",
@@ -1034,6 +1013,12 @@
       "tvg-name": "Times Brasil (720p)",
       "categoria": "News",
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
+    },
+    {
+      "nome": "TV A Folha (720p)",
+      "tvg-name": "TV A Folha (720p)",
+      "categoria": "News",
+      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
     },
     {
       "nome": "TV Brusque (720p)",
@@ -1322,12 +1307,6 @@
       "tvg-name": "SBT Nova Mutum (818p)",
       "categoria": "Undefined",
       "url": "https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8"
-    },
-    {
-      "nome": "SIC TV (720p)",
-      "tvg-name": "SIC TV (720p)",
-      "categoria": "Undefined",
-      "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8"
     },
     {
       "nome": "TV A Critica (1080p)",
