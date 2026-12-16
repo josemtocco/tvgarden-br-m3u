@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-16T16:53:20.334788+00:00",
+  "atualizado_em_utc": "2026-12-16T23:52:15.333735+00:00",
   "total_encontrados": 409,
   "total_https": 315,
-  "total_aprovados": 251,
-  "total_removidos_por_teste": 64,
+  "total_aprovados": 249,
+  "total_removidos_por_teste": 66,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -34,7 +34,6 @@
     "Education;General",
     "Entertainment",
     "Entertainment;General",
-    "Entertainment;General;Movies;Music",
     "Entertainment;News",
     "Family",
     "General",
@@ -493,12 +492,6 @@
       "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
     },
     {
-      "nome": "+MaisUm (720p)",
-      "tvg-name": "+MaisUm (720p)",
-      "categoria": "Entertainment;General;Movies;Music",
-      "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
-    },
-    {
       "nome": "TV Zoom (720p)",
       "tvg-name": "TV Zoom (720p)",
       "categoria": "Entertainment;News",
@@ -607,12 +600,6 @@
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
     },
     {
-      "nome": "Rede Brasil (1080p)",
-      "tvg-name": "Rede Brasil (1080p)",
-      "categoria": "General",
-      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
-    },
-    {
       "nome": "Rede SPTV (360p)",
       "tvg-name": "Rede SPTV (360p)",
       "categoria": "General",
@@ -671,6 +658,12 @@
       "tvg-name": "TV Alternativa (410p)",
       "categoria": "General",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+    },
+    {
+      "nome": "TV Brasil Oeste (720p)",
+      "tvg-name": "TV Brasil Oeste (720p)",
+      "categoria": "General",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -1115,12 +1108,6 @@
       "tvg-name": "J3NEWS TV",
       "categoria": "News",
       "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
-    },
-    {
-      "nome": "Plena TV (720p)",
-      "tvg-name": "Plena TV (720p)",
-      "categoria": "News",
-      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
     },
     {
       "nome": "Pluto TV Record News (720p)",
