@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-15T09:48:13.120420+00:00",
-  "total_encontrados": 406,
-  "total_https": 312,
-  "total_aprovados": 242,
-  "total_removidos_por_teste": 70,
+  "atualizado_em_utc": "2026-12-16T05:43:57.451483+00:00",
+  "total_encontrados": 409,
+  "total_https": 315,
+  "total_aprovados": 250,
+  "total_removidos_por_teste": 65,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -235,6 +235,12 @@
       "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8"
     },
     {
+      "nome": "Animal Planet (Brazil) HD (720p)",
+      "tvg-name": "Animal Planet (Brazil) HD (720p)",
+      "categoria": "Documentary",
+      "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
+    },
+    {
       "nome": "Detetives Medicos",
       "tvg-name": "Detetives Medicos",
       "categoria": "Documentary",
@@ -281,6 +287,12 @@
       "tvg-name": "Smithsonian Channel Pluto TV",
       "categoria": "Documentary",
       "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8"
+    },
+    {
+      "nome": "Urban Docs (720p)",
+      "tvg-name": "Urban Docs (720p)",
+      "categoria": "Documentary",
+      "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
     },
     {
       "nome": "Pluto TV Aliens",
@@ -443,6 +455,12 @@
       "tvg-name": "Pluto TV Retro",
       "categoria": "Entertainment",
       "url": "https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8"
+    },
+    {
+      "nome": "Rede NGT (1080p)",
+      "tvg-name": "Rede NGT (1080p)",
+      "categoria": "Entertainment",
+      "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8"
     },
     {
       "nome": "TV Curuca (360p)",
@@ -649,12 +667,6 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
-      "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-    },
-    {
       "nome": "TV BRICS Portuguese (1080p)",
       "tvg-name": "TV BRICS Portuguese (1080p)",
       "categoria": "General",
@@ -725,6 +737,12 @@
       "tvg-name": "TV Sao Raimundo (268p)",
       "categoria": "General",
       "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
+    },
+    {
+      "nome": "TVCOM Maceio (480p)",
+      "tvg-name": "TVCOM Maceio (480p)",
+      "categoria": "General",
+      "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
     },
     {
       "nome": "TVitape (720p)",
@@ -827,6 +845,12 @@
       "tvg-name": "Turma da Monica (720p)",
       "categoria": "Kids",
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
+    },
+    {
+      "nome": "Urban Kids (720p)",
+      "tvg-name": "Urban Kids (720p)",
+      "categoria": "Kids",
+      "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
     },
     {
       "nome": "TV Camara (Brazil) (1080p)",
@@ -1123,12 +1147,6 @@
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
     },
     {
-      "nome": "TV A Folha (720p)",
-      "tvg-name": "TV A Folha (720p)",
-      "categoria": "News",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
-    },
-    {
       "nome": "TV Brusque (720p)",
       "tvg-name": "TV Brusque (720p)",
       "categoria": "News",
@@ -1423,6 +1441,12 @@
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
     },
     {
+      "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "categoria": "Undefined",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
+    },
+    {
       "nome": "Discovery Theater (720p)",
       "tvg-name": "Discovery Theater (720p)",
       "categoria": "Undefined",
@@ -1445,6 +1469,18 @@
       "tvg-name": "Pluto TV Historia (United States)",
       "categoria": "Undefined",
       "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8"
+    },
+    {
+      "nome": "Rede Meio Norte (720p)",
+      "tvg-name": "Rede Meio Norte (720p)",
+      "categoria": "Undefined",
+      "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
+    },
+    {
+      "nome": "SBT Nacional (1080p)",
+      "tvg-name": "SBT Nacional (1080p)",
+      "categoria": "Undefined",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
     },
     {
       "nome": "SBT Nova Mutum (818p)",
@@ -1495,10 +1531,22 @@
       "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8"
     },
     {
+      "nome": "TV Escola (720p)",
+      "tvg-name": "TV Escola (720p)",
+      "categoria": "Undefined",
+      "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
+    },
+    {
       "nome": "TV Guara (720p) [Not 24/7]",
       "tvg-name": "TV Guara (720p) [Not 24/7]",
       "categoria": "Undefined",
       "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+    },
+    {
+      "nome": "TV Sul Bahia (320p)",
+      "tvg-name": "TV Sul Bahia (320p)",
+      "categoria": "Undefined",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
     },
     {
       "nome": "TV Vila Real (720p)",
