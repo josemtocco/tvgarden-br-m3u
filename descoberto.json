@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-17T12:40:00.387433+00:00",
+  "atualizado_em_utc": "2026-12-17T21:54:07.137591+00:00",
   "total_encontrados": 414,
   "total_https": 320,
-  "total_aprovados": 255,
-  "total_removidos_por_teste": 65,
+  "total_aprovados": 223,
+  "total_removidos_por_teste": 97,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -14,9 +14,7 @@
   "categorias": [
     "Animation",
     "Animation;Comedy",
-    "Animation;Kids",
     "Animation;Kids;Religious",
-    "Auto",
     "Auto;Documentary",
     "Classic",
     "Classic;Series",
@@ -42,12 +40,10 @@
     "Legislative",
     "Lifestyle",
     "Movies",
-    "Movies;Series",
     "Music",
     "News",
     "Outdoor;Sports",
     "Religious",
-    "Science",
     "Series",
     "Shop",
     "Sports",
@@ -121,28 +117,10 @@
       "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8"
     },
     {
-      "nome": "Cartoon Network Latin America Brazil (720p)",
-      "tvg-name": "Cartoon Network Latin America Brazil (720p)",
-      "categoria": "Animation;Kids",
-      "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8"
-    },
-    {
-      "nome": "Cartoonito Latin America Brazil (720p)",
-      "tvg-name": "Cartoonito Latin America Brazil (720p)",
-      "categoria": "Animation;Kids",
-      "url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8"
-    },
-    {
       "nome": "Kuriakos Kids (1080p)",
       "tvg-name": "Kuriakos Kids (1080p)",
       "categoria": "Animation;Kids;Religious",
       "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
-    },
-    {
-      "nome": "Discovery Turbo Latin America Brazil (720p)",
-      "tvg-name": "Discovery Turbo Latin America Brazil (720p)",
-      "categoria": "Auto",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8"
     },
     {
       "nome": "Pluto TV Turbo",
@@ -241,22 +219,10 @@
       "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8"
     },
     {
-      "nome": "Animal Planet (Brazil) HD (720p)",
-      "tvg-name": "Animal Planet (Brazil) HD (720p)",
-      "categoria": "Documentary",
-      "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
-    },
-    {
       "nome": "Detetives Medicos",
       "tvg-name": "Detetives Medicos",
       "categoria": "Documentary",
       "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8"
-    },
-    {
-      "nome": "Investigation Discovery (Brazil) (720p)",
-      "tvg-name": "Investigation Discovery (Brazil) (720p)",
-      "categoria": "Documentary",
-      "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
     },
     {
       "nome": "NatureTime BR (720p)",
@@ -293,12 +259,6 @@
       "tvg-name": "Smithsonian Channel Pluto TV",
       "categoria": "Documentary",
       "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8"
-    },
-    {
-      "nome": "Urban Docs (720p)",
-      "tvg-name": "Urban Docs (720p)",
-      "categoria": "Documentary",
-      "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
     },
     {
       "nome": "Pluto TV Aliens",
@@ -377,18 +337,6 @@
       "tvg-name": "Conecta Mais TV (720p)",
       "categoria": "Entertainment",
       "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8"
-    },
-    {
-      "nome": "Discovery Channel Latin America Brazil (720p)",
-      "tvg-name": "Discovery Channel Latin America Brazil (720p)",
-      "categoria": "Entertainment",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8"
-    },
-    {
-      "nome": "Discovery World Brazil (720p)",
-      "tvg-name": "Discovery World Brazil (720p)",
-      "categoria": "Entertainment",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8"
     },
     {
       "nome": "ElyTV (360p)",
@@ -511,12 +459,6 @@
       "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
     },
     {
-      "nome": "HBO Family (720p)",
-      "tvg-name": "HBO Family (720p)",
-      "categoria": "Family",
-      "url": "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
-    },
-    {
       "nome": "The Pet Collective Brazil (720p)",
       "tvg-name": "The Pet Collective Brazil (720p)",
       "categoria": "Family",
@@ -533,12 +475,6 @@
       "tvg-name": "Araruna TV (614p)",
       "categoria": "General",
       "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-    },
-    {
-      "nome": "Band RS (720p)",
-      "tvg-name": "Band RS (720p)",
-      "categoria": "General",
-      "url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
     },
     {
       "nome": "Canal UOL (1080p)",
@@ -637,12 +573,6 @@
       "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8"
     },
     {
-      "nome": "Rede TV! (720p)",
-      "tvg-name": "Rede TV! (720p)",
-      "categoria": "General",
-      "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8"
-    },
-    {
       "nome": "Rede TV! Mais (720p)",
       "tvg-name": "Rede TV! Mais (720p)",
       "categoria": "General",
@@ -689,6 +619,12 @@
       "tvg-name": "TV Alternativa (410p)",
       "categoria": "General",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+    },
+    {
+      "nome": "TV Arapuan (720p)",
+      "tvg-name": "TV Arapuan (720p)",
+      "categoria": "General",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
     },
     {
       "nome": "TV Brasil Oeste (720p)",
@@ -799,12 +735,6 @@
       "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8"
     },
     {
-      "nome": "Discovery Kids Latin America Brazil (720p)",
-      "tvg-name": "Discovery Kids Latin America Brazil (720p)",
-      "categoria": "Kids",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8"
-    },
-    {
       "nome": "Nick Jr. Club (United States) BR (720p)",
       "tvg-name": "Nick Jr. Club (United States) BR (720p)",
       "categoria": "Kids",
@@ -877,28 +807,10 @@
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
     },
     {
-      "nome": "Urban Kids (720p)",
-      "tvg-name": "Urban Kids (720p)",
-      "categoria": "Kids",
-      "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
-    },
-    {
       "nome": "TV Camara (Brazil) (1080p)",
       "tvg-name": "TV Camara (Brazil) (1080p)",
       "categoria": "Legislative",
       "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
-    },
-    {
-      "nome": "FashionTV (Brazil) (720p)",
-      "tvg-name": "FashionTV (Brazil) (720p)",
-      "categoria": "Lifestyle",
-      "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
-    },
-    {
-      "nome": "HGTV Latin America Brazil (720p)",
-      "tvg-name": "HGTV Latin America Brazil (720p)",
-      "categoria": "Lifestyle",
-      "url": "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8"
     },
     {
       "nome": "Pluto TV Cozinha",
@@ -925,12 +837,6 @@
       "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8"
     },
     {
-      "nome": "Cinemax (Brazil) (720p)",
-      "tvg-name": "Cinemax (Brazil) (720p)",
-      "categoria": "Movies",
-      "url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
-    },
-    {
       "nome": "Classique TV (360p)",
       "tvg-name": "Classique TV (360p)",
       "categoria": "Movies",
@@ -941,24 +847,6 @@
       "tvg-name": "Filmes Suspense",
       "categoria": "Movies",
       "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8"
-    },
-    {
-      "nome": "HBO Mundi (720p)",
-      "tvg-name": "HBO Mundi (720p)",
-      "categoria": "Movies",
-      "url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
-    },
-    {
-      "nome": "HBO Pop (720p)",
-      "tvg-name": "HBO Pop (720p)",
-      "categoria": "Movies",
-      "url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
-    },
-    {
-      "nome": "HBO Signature (720p)",
-      "tvg-name": "HBO Signature (720p)",
-      "categoria": "Movies",
-      "url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
     },
     {
       "nome": "MyTime Movie Network (Brazil) (720p)",
@@ -1069,24 +957,6 @@
       "url": "https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8"
     },
     {
-      "nome": "Warner Channel Brazil (720p)",
-      "tvg-name": "Warner Channel Brazil (720p)",
-      "categoria": "Movies",
-      "url": "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8"
-    },
-    {
-      "nome": "HBO (Brazil) HD (720p)",
-      "tvg-name": "HBO (Brazil) HD (720p)",
-      "categoria": "Movies;Series",
-      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
-    },
-    {
-      "nome": "HBO 2 (Brazil) (720p)",
-      "tvg-name": "HBO 2 (Brazil) (720p)",
-      "categoria": "Movies;Series",
-      "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
-    },
-    {
       "nome": "KpopTV Play (720p)",
       "tvg-name": "KpopTV Play (720p)",
       "categoria": "Music",
@@ -1151,6 +1021,12 @@
       "tvg-name": "J3NEWS TV",
       "categoria": "News",
       "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
+    },
+    {
+      "nome": "Plena TV (720p)",
+      "tvg-name": "Plena TV (720p)",
+      "categoria": "News",
+      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
     },
     {
       "nome": "Pluto TV Record News (720p)",
@@ -1285,12 +1161,6 @@
       "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8"
     },
     {
-      "nome": "Discovery Science Latin America Brazil (720p)",
-      "tvg-name": "Discovery Science Latin America Brazil (720p)",
-      "categoria": "Science",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8"
-    },
-    {
       "nome": "CSI: Miami BR",
       "tvg-name": "CSI: Miami BR",
       "categoria": "Series",
@@ -1411,18 +1281,6 @@
       "url": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8"
     },
     {
-      "nome": "TNT Novelas Brazil (720p)",
-      "tvg-name": "TNT Novelas Brazil (720p)",
-      "categoria": "Series",
-      "url": "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8"
-    },
-    {
-      "nome": "TNT Series Latin America Brazil (720p)",
-      "tvg-name": "TNT Series Latin America Brazil (720p)",
-      "categoria": "Series",
-      "url": "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8"
-    },
-    {
       "nome": "TV Series (480p)",
       "tvg-name": "TV Series (480p)",
       "categoria": "Series",
@@ -1433,24 +1291,6 @@
       "tvg-name": "1001 Noites (480p)",
       "categoria": "Shop",
       "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
-    },
-    {
-      "nome": "ESPN (Brazil) HD (720p)",
-      "tvg-name": "ESPN (Brazil) HD (720p)",
-      "categoria": "Sports",
-      "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8"
-    },
-    {
-      "nome": "ESPN 3 HD (720p)",
-      "tvg-name": "ESPN 3 HD (720p)",
-      "categoria": "Sports",
-      "url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8"
-    },
-    {
-      "nome": "ESPN 4 HD (720p)",
-      "tvg-name": "ESPN 4 HD (720p)",
-      "categoria": "Sports",
-      "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8"
     },
     {
       "nome": "FIFA+ Portuguese (720p)",
@@ -1471,22 +1311,16 @@
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
     },
     {
+      "nome": "Boas Novas (1080p)",
+      "tvg-name": "Boas Novas (1080p)",
+      "categoria": "Undefined",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
+    },
+    {
       "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
       "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
       "categoria": "Undefined",
       "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
-    },
-    {
-      "nome": "Discovery Theater (720p)",
-      "tvg-name": "Discovery Theater (720p)",
-      "categoria": "Undefined",
-      "url": "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8"
-    },
-    {
-      "nome": "HBO+ (720p)",
-      "tvg-name": "HBO+ (720p)",
-      "categoria": "Undefined",
-      "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"
     },
     {
       "nome": "L!ke (1080p)",
@@ -1525,24 +1359,6 @@
       "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8"
     },
     {
-      "nome": "Space Brazil (720p)",
-      "tvg-name": "Space Brazil (720p)",
-      "categoria": "Undefined",
-      "url": "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8"
-    },
-    {
-      "nome": "TCM Latin America Brazil (720p)",
-      "tvg-name": "TCM Latin America Brazil (720p)",
-      "categoria": "Undefined",
-      "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
-    },
-    {
-      "nome": "TNT Latin America Brazil (720p)",
-      "tvg-name": "TNT Latin America Brazil (720p)",
-      "categoria": "Undefined",
-      "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8"
-    },
-    {
       "nome": "TV A Critica (1080p)",
       "tvg-name": "TV A Critica (1080p)",
       "categoria": "Undefined",
@@ -1561,12 +1377,6 @@
       "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8"
     },
     {
-      "nome": "TV Escola (720p)",
-      "tvg-name": "TV Escola (720p)",
-      "categoria": "Undefined",
-      "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
-    },
-    {
       "nome": "TV Guara (720p) [Not 24/7]",
       "tvg-name": "TV Guara (720p) [Not 24/7]",
       "categoria": "Undefined",
@@ -1577,12 +1387,6 @@
       "tvg-name": "TV Sul Bahia (320p)",
       "categoria": "Undefined",
       "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-    },
-    {
-      "nome": "TV Vila Real (720p)",
-      "tvg-name": "TV Vila Real (720p)",
-      "categoria": "Undefined",
-      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8"
     }
   ]
 }
