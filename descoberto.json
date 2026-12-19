@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-19T04:32:53.839262+00:00",
+  "atualizado_em_utc": "2026-12-19T11:42:17.079650+00:00",
   "total_encontrados": 410,
   "total_https": 321,
-  "total_aprovados": 221,
-  "total_removidos_por_teste": 100,
+  "total_aprovados": 220,
+  "total_removidos_por_teste": 101,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -37,6 +37,7 @@
     "Family",
     "General",
     "Kids",
+    "Legislative",
     "Lifestyle",
     "Movies",
     "Music",
@@ -566,12 +567,6 @@
       "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
     },
     {
-      "nome": "Rede Brasil (1080p)",
-      "tvg-name": "Rede Brasil (1080p)",
-      "categoria": "General",
-      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
-    },
-    {
       "nome": "Rede SPTV (360p)",
       "tvg-name": "Rede SPTV (360p)",
       "categoria": "General",
@@ -620,18 +615,6 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
-      "nome": "TV Arapuan (720p)",
-      "tvg-name": "TV Arapuan (720p)",
-      "categoria": "General",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-    },
-    {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
-      "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-    },
-    {
       "nome": "TV BRICS Portuguese (1080p)",
       "tvg-name": "TV BRICS Portuguese (1080p)",
       "categoria": "General",
@@ -672,6 +655,12 @@
       "tvg-name": "TV Marajoara (720p)",
       "categoria": "General",
       "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
+    },
+    {
+      "nome": "TV Metropole (720p) [Not 24/7]",
+      "tvg-name": "TV Metropole (720p) [Not 24/7]",
+      "categoria": "General",
+      "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
     },
     {
       "nome": "TV Passo Fundo (720p)",
@@ -798,6 +787,12 @@
       "tvg-name": "Turma da Monica (720p)",
       "categoria": "Kids",
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
+    },
+    {
+      "nome": "TV Camara (Brazil) (1080p)",
+      "tvg-name": "TV Camara (Brazil) (1080p)",
+      "categoria": "Legislative",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
     {
       "nome": "Pluto TV Cozinha",
