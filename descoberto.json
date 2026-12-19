@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-19T16:45:29.263850+00:00",
+  "atualizado_em_utc": "2026-12-19T21:00:22.370193+00:00",
   "total_encontrados": 410,
   "total_https": 321,
-  "total_aprovados": 222,
-  "total_removidos_por_teste": 99,
+  "total_aprovados": 221,
+  "total_removidos_por_teste": 100,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -625,12 +625,6 @@
       "tvg-name": "TV Alternativa (410p)",
       "categoria": "General",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-    },
-    {
-      "nome": "TV Arapuan (720p)",
-      "tvg-name": "TV Arapuan (720p)",
-      "categoria": "General",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
     },
     {
       "nome": "TV Brasil Oeste (720p)",
@@ -1311,10 +1305,10 @@
       "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8"
     },
     {
-      "nome": "Amazon Sat (1080p)",
-      "tvg-name": "Amazon Sat (1080p)",
+      "nome": "Boas Novas (1080p)",
+      "tvg-name": "Boas Novas (1080p)",
       "categoria": "Undefined",
-      "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
     },
     {
       "nome": "L!ke (1080p)",
