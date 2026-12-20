@@ -1,7 +1,7 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-20T17:02:09.675443+00:00",
+  "atualizado_em_utc": "2026-12-20T21:17:19.773554+00:00",
   "total_encontrados": 410,
   "total_https": 321,
   "total_aprovados": 220,
@@ -1107,6 +1107,12 @@
       "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
     },
     {
+      "nome": "Rede Gospel (1080p)",
+      "tvg-name": "Rede Gospel (1080p)",
+      "categoria": "Religious",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+    },
+    {
       "nome": "RIT TV (1080p)",
       "tvg-name": "RIT TV (1080p)",
       "categoria": "Religious",
@@ -1363,12 +1369,6 @@
       "tvg-name": "TV Guara (720p) [Not 24/7]",
       "categoria": "Undefined",
       "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
-    },
-    {
-      "nome": "TV Vila Real (720p)",
-      "tvg-name": "TV Vila Real (720p)",
-      "categoria": "Undefined",
-      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8"
     }
   ]
 }
