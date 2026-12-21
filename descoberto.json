@@ -1,7 +1,7 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-20T21:17:19.773554+00:00",
+  "atualizado_em_utc": "2026-12-21T04:47:41.611970+00:00",
   "total_encontrados": 410,
   "total_https": 321,
   "total_aprovados": 220,
@@ -45,7 +45,6 @@
     "Outdoor;Sports",
     "Religious",
     "Series",
-    "Shop",
     "Sports",
     "Undefined"
   ],
@@ -1017,6 +1016,12 @@
       "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
     },
     {
+      "nome": "Plena TV (720p)",
+      "tvg-name": "Plena TV (720p)",
+      "categoria": "News",
+      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
+    },
+    {
       "nome": "Pluto TV Record News (720p)",
       "tvg-name": "Pluto TV Record News (720p)",
       "categoria": "News",
@@ -1273,12 +1278,6 @@
       "tvg-name": "TV Series (480p)",
       "categoria": "Series",
       "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-    },
-    {
-      "nome": "1001 Noites (480p)",
-      "tvg-name": "1001 Noites (480p)",
-      "categoria": "Shop",
-      "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
     },
     {
       "nome": "FIFA+ Portuguese (720p)",
