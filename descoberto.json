@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-21T04:47:41.611970+00:00",
+  "atualizado_em_utc": "2026-12-21T14:39:30.644149+00:00",
   "total_encontrados": 410,
   "total_https": 321,
-  "total_aprovados": 220,
-  "total_removidos_por_teste": 101,
+  "total_aprovados": 221,
+  "total_removidos_por_teste": 100,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -37,7 +37,6 @@
     "Family",
     "General",
     "Kids",
-    "Legislative",
     "Lifestyle",
     "Movies",
     "Music",
@@ -45,6 +44,7 @@
     "Outdoor;Sports",
     "Religious",
     "Series",
+    "Shop",
     "Sports",
     "Undefined"
   ],
@@ -626,6 +626,12 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
+      "nome": "TV Arapuan (720p)",
+      "tvg-name": "TV Arapuan (720p)",
+      "categoria": "General",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+    },
+    {
       "nome": "TV BRICS Portuguese (1080p)",
       "tvg-name": "TV BRICS Portuguese (1080p)",
       "categoria": "General",
@@ -666,12 +672,6 @@
       "tvg-name": "TV Marajoara (720p)",
       "categoria": "General",
       "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
-    },
-    {
-      "nome": "TV Metropole (720p) [Not 24/7]",
-      "tvg-name": "TV Metropole (720p) [Not 24/7]",
-      "categoria": "General",
-      "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
     },
     {
       "nome": "TV Passo Fundo (720p)",
@@ -798,12 +798,6 @@
       "tvg-name": "Turma da Monica (720p)",
       "categoria": "Kids",
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
-    },
-    {
-      "nome": "TV Camara (Brazil) (1080p)",
-      "tvg-name": "TV Camara (Brazil) (1080p)",
-      "categoria": "Legislative",
-      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
     {
       "nome": "Pluto TV Cozinha",
@@ -1280,6 +1274,12 @@
       "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
     },
     {
+      "nome": "1001 Noites (480p)",
+      "tvg-name": "1001 Noites (480p)",
+      "categoria": "Shop",
+      "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
+    },
+    {
       "nome": "FIFA+ Portuguese (720p)",
       "tvg-name": "FIFA+ Portuguese (720p)",
       "categoria": "Sports",
@@ -1368,6 +1368,12 @@
       "tvg-name": "TV Guara (720p) [Not 24/7]",
       "categoria": "Undefined",
       "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+    },
+    {
+      "nome": "TV Sul Bahia (320p)",
+      "tvg-name": "TV Sul Bahia (320p)",
+      "categoria": "Undefined",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
     }
   ]
 }
