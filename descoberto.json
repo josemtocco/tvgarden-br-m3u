@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-21T14:39:30.644149+00:00",
+  "atualizado_em_utc": "2026-12-22T00:13:35.941626+00:00",
   "total_encontrados": 410,
   "total_https": 321,
-  "total_aprovados": 221,
-  "total_removidos_por_teste": 100,
+  "total_aprovados": 224,
+  "total_removidos_por_teste": 97,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -37,6 +37,7 @@
     "Family",
     "General",
     "Kids",
+    "Legislative",
     "Lifestyle",
     "Movies",
     "Music",
@@ -674,6 +675,12 @@
       "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
     },
     {
+      "nome": "TV Metropole (720p) [Not 24/7]",
+      "tvg-name": "TV Metropole (720p) [Not 24/7]",
+      "categoria": "General",
+      "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
+    },
+    {
       "nome": "TV Passo Fundo (720p)",
       "tvg-name": "TV Passo Fundo (720p)",
       "categoria": "General",
@@ -798,6 +805,12 @@
       "tvg-name": "Turma da Monica (720p)",
       "categoria": "Kids",
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
+    },
+    {
+      "nome": "TV Camara (Brazil) (1080p)",
+      "tvg-name": "TV Camara (Brazil) (1080p)",
+      "categoria": "Legislative",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
     {
       "nome": "Pluto TV Cozinha",
@@ -1374,6 +1387,12 @@
       "tvg-name": "TV Sul Bahia (320p)",
       "categoria": "Undefined",
       "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
+    },
+    {
+      "nome": "TV Vila Real (720p)",
+      "tvg-name": "TV Vila Real (720p)",
+      "categoria": "Undefined",
+      "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8"
     }
   ]
 }
