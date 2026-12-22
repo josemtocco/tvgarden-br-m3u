@@ -1,7 +1,7 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-22T00:13:35.941626+00:00",
+  "atualizado_em_utc": "2026-12-22T13:43:11.347429+00:00",
   "total_encontrados": 410,
   "total_https": 321,
   "total_aprovados": 224,
@@ -273,8 +273,8 @@
       "url": "https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8"
     },
     {
-      "nome": "ISTV (Brazil) (720p) [Not 24/7]",
-      "tvg-name": "ISTV (Brazil) (720p) [Not 24/7]",
+      "nome": "ISTV (720p) [Not 24/7]",
+      "tvg-name": "ISTV (720p) [Not 24/7]",
       "categoria": "Education",
       "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8"
     },
@@ -447,8 +447,8 @@
       "url": "https://umatv.nuvemplay.live/hls/stream.m3u8"
     },
     {
-      "nome": "NTV (Brazil) (720p)",
-      "tvg-name": "NTV (Brazil) (720p)",
+      "nome": "NTV (720p)",
+      "tvg-name": "NTV (720p)",
       "categoria": "Entertainment;General",
       "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
     },
@@ -735,14 +735,14 @@
       "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8"
     },
     {
-      "nome": "Nick Jr. Club (United States) BR (720p)",
-      "tvg-name": "Nick Jr. Club (United States) BR (720p)",
+      "nome": "Nick Jr. Club BR (720p)",
+      "tvg-name": "Nick Jr. Club BR (720p)",
       "categoria": "Kids",
       "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8"
     },
     {
-      "nome": "Nickelodeon (Brazil) (480p)",
-      "tvg-name": "Nickelodeon (Brazil) (480p)",
+      "nome": "Nickelodeon (480p)",
+      "tvg-name": "Nickelodeon (480p)",
       "categoria": "Kids",
       "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8"
     },
@@ -807,8 +807,8 @@
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
     },
     {
-      "nome": "TV Camara (Brazil) (1080p)",
-      "tvg-name": "TV Camara (Brazil) (1080p)",
+      "nome": "TV Camara (1080p)",
+      "tvg-name": "TV Camara (1080p)",
       "categoria": "Legislative",
       "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
@@ -849,8 +849,8 @@
       "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8"
     },
     {
-      "nome": "MyTime Movie Network (Brazil) (720p)",
-      "tvg-name": "MyTime Movie Network (Brazil) (720p)",
+      "nome": "MyTime Movie Network (720p)",
+      "tvg-name": "MyTime Movie Network (720p)",
       "categoria": "Movies",
       "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
     },
@@ -867,8 +867,8 @@
       "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8"
     },
     {
-      "nome": "Pluto TV Cine Comedia (United States) BR",
-      "tvg-name": "Pluto TV Cine Comedia (United States) BR",
+      "nome": "Pluto TV Cine Comedia BR",
+      "tvg-name": "Pluto TV Cine Comedia BR",
       "categoria": "Movies",
       "url": "https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8"
     },
@@ -1329,8 +1329,8 @@
       "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8"
     },
     {
-      "nome": "Pluto TV Historia (United States)",
-      "tvg-name": "Pluto TV Historia (United States)",
+      "nome": "Pluto TV Historia",
+      "tvg-name": "Pluto TV Historia",
       "categoria": "Undefined",
       "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8"
     },
