@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-23T13:23:59.268286+00:00",
+  "atualizado_em_utc": "2026-12-23T22:42:05.923011+00:00",
   "total_encontrados": 380,
   "total_https": 289,
-  "total_aprovados": 223,
-  "total_removidos_por_teste": 66,
+  "total_aprovados": 226,
+  "total_removidos_por_teste": 63,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -212,6 +212,12 @@
       "tvg-name": "Bem Mais TV (1080p)",
       "categoria": "Culture;Education",
       "url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8"
+    },
+    {
+      "nome": "TVE RS (1080p)",
+      "tvg-name": "TVE RS (1080p)",
+      "categoria": "Culture;Education",
+      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
     },
     {
       "nome": "Unisul TV (720p)",
@@ -520,6 +526,12 @@
       "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8"
     },
     {
+      "nome": "ConecTV Brasil (720p)",
+      "tvg-name": "ConecTV Brasil (720p)",
+      "categoria": "General",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8"
+    },
+    {
       "nome": "Conexao TV (720p)",
       "tvg-name": "Conexao TV (720p)",
       "categoria": "General",
@@ -634,12 +646,6 @@
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
     },
     {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
-      "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-    },
-    {
       "nome": "TV BRICS Portuguese (1080p)",
       "tvg-name": "TV BRICS Portuguese (1080p)",
       "categoria": "General",
@@ -722,6 +728,12 @@
       "tvg-name": "TVLatinaSat (720p)",
       "categoria": "General",
       "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8"
+    },
+    {
+      "nome": "TVNBN (720p)",
+      "tvg-name": "TVNBN (720p)",
+      "categoria": "General",
+      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8"
     },
     {
       "nome": "Avatar: A lenda de Aang",
@@ -1124,6 +1136,12 @@
       "tvg-name": "Plenitude TV (1080p)",
       "categoria": "Religious",
       "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
+    },
+    {
+      "nome": "Rede Gospel (1080p)",
+      "tvg-name": "Rede Gospel (1080p)",
+      "categoria": "Religious",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
     },
     {
       "nome": "RIT TV (1080p)",
