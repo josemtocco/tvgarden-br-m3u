@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "atualizado_em_utc": "2026-12-23T05:26:11.143021+00:00",
-  "duracao_segundos": 24.07,
-  "canais_gerados": 225,
+  "atualizado_em_utc": "2026-12-23T13:23:59.268286+00:00",
+  "duracao_segundos": 24.19,
+  "canais_gerados": 223,
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
   "playlist": "lista.m3u"
