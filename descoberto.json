@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-22T22:51:03.843847+00:00",
-  "total_encontrados": 410,
-  "total_https": 321,
-  "total_aprovados": 224,
-  "total_removidos_por_teste": 97,
+  "atualizado_em_utc": "2026-12-23T05:26:11.143021+00:00",
+  "total_encontrados": 380,
+  "total_https": 289,
+  "total_aprovados": 225,
+  "total_removidos_por_teste": 64,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -14,6 +14,7 @@
   "categorias": [
     "Animation",
     "Animation;Comedy",
+    "Animation;Kids",
     "Animation;Kids;Religious",
     "Auto;Documentary",
     "Classic",
@@ -115,6 +116,18 @@
       "tvg-name": "South Park: Colecao Stan",
       "categoria": "Animation;Comedy",
       "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8"
+    },
+    {
+      "nome": "Cartoon Network Latin America Brazil (720p)",
+      "tvg-name": "Cartoon Network Latin America Brazil (720p)",
+      "categoria": "Animation;Kids",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
+    },
+    {
+      "nome": "Cartoonito Latin America Brazil (720p)",
+      "tvg-name": "Cartoonito Latin America Brazil (720p)",
+      "categoria": "Animation;Kids",
+      "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
     },
     {
       "nome": "Kuriakos Kids (1080p)",
@@ -273,8 +286,8 @@
       "url": "https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8"
     },
     {
-      "nome": "ISTV (720p) [Not 24/7]",
-      "tvg-name": "ISTV (720p) [Not 24/7]",
+      "nome": "ISTV (Brazil) (720p) [Not 24/7]",
+      "tvg-name": "ISTV (Brazil) (720p) [Not 24/7]",
       "categoria": "Education",
       "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8"
     },
@@ -447,8 +460,8 @@
       "url": "https://umatv.nuvemplay.live/hls/stream.m3u8"
     },
     {
-      "nome": "NTV (720p)",
-      "tvg-name": "NTV (720p)",
+      "nome": "NTV (Brazil) (720p)",
+      "tvg-name": "NTV (Brazil) (720p)",
       "categoria": "Entertainment;General",
       "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
     },
@@ -663,12 +676,6 @@
       "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
     },
     {
-      "nome": "TV Guarapari (720p)",
-      "tvg-name": "TV Guarapari (720p)",
-      "categoria": "General",
-      "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8"
-    },
-    {
       "nome": "TV Mais Marica (1080p)",
       "tvg-name": "TV Mais Marica (1080p)",
       "categoria": "General",
@@ -741,14 +748,20 @@
       "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8"
     },
     {
-      "nome": "Nick Jr. Club BR (720p)",
-      "tvg-name": "Nick Jr. Club BR (720p)",
+      "nome": "Discovery Kids Latin America Brazil (720p)",
+      "tvg-name": "Discovery Kids Latin America Brazil (720p)",
+      "categoria": "Kids",
+      "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
+    },
+    {
+      "nome": "Nick Jr. Club (United States) BR (720p)",
+      "tvg-name": "Nick Jr. Club (United States) BR (720p)",
       "categoria": "Kids",
       "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8"
     },
     {
-      "nome": "Nickelodeon (480p)",
-      "tvg-name": "Nickelodeon (480p)",
+      "nome": "Nickelodeon (Brazil) (480p)",
+      "tvg-name": "Nickelodeon (Brazil) (480p)",
       "categoria": "Kids",
       "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8"
     },
@@ -813,8 +826,8 @@
       "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
     },
     {
-      "nome": "TV Camara (1080p)",
-      "tvg-name": "TV Camara (1080p)",
+      "nome": "TV Camara (Brazil) (1080p)",
+      "tvg-name": "TV Camara (Brazil) (1080p)",
       "categoria": "Legislative",
       "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
@@ -855,8 +868,8 @@
       "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8"
     },
     {
-      "nome": "MyTime Movie Network (720p)",
-      "tvg-name": "MyTime Movie Network (720p)",
+      "nome": "MyTime Movie Network (Brazil) (720p)",
+      "tvg-name": "MyTime Movie Network (Brazil) (720p)",
       "categoria": "Movies",
       "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
     },
@@ -873,8 +886,8 @@
       "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8"
     },
     {
-      "nome": "Pluto TV Cine Comedia BR",
-      "tvg-name": "Pluto TV Cine Comedia BR",
+      "nome": "Pluto TV Cine Comedia (United States) BR",
+      "tvg-name": "Pluto TV Cine Comedia (United States) BR",
       "categoria": "Movies",
       "url": "https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8"
     },
@@ -1311,12 +1324,6 @@
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
     },
     {
-      "nome": "Boas Novas (1080p)",
-      "tvg-name": "Boas Novas (1080p)",
-      "categoria": "Undefined",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
-    },
-    {
       "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
       "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
       "categoria": "Undefined",
@@ -1329,8 +1336,8 @@
       "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8"
     },
     {
-      "nome": "Pluto TV Historia",
-      "tvg-name": "Pluto TV Historia",
+      "nome": "Pluto TV Historia (United States)",
+      "tvg-name": "Pluto TV Historia (United States)",
       "categoria": "Undefined",
       "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8"
     },
