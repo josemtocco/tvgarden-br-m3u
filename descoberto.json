@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-24T05:29:33.714090+00:00",
+  "atualizado_em_utc": "2026-12-24T13:30:58.776339+00:00",
   "total_encontrados": 380,
   "total_https": 289,
-  "total_aprovados": 223,
-  "total_removidos_por_teste": 66,
+  "total_aprovados": 221,
+  "total_removidos_por_teste": 68,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -220,6 +220,12 @@
       "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
     },
     {
+      "nome": "Unisul TV (720p)",
+      "tvg-name": "Unisul TV (720p)",
+      "categoria": "Culture;Education",
+      "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token="
+    },
+    {
       "nome": "TV UFOP (1080p)",
       "tvg-name": "TV UFOP (1080p)",
       "categoria": "Culture;Education;Public",
@@ -320,12 +326,6 @@
       "tvg-name": "Pronto-socorro: Historias De Emergencia",
       "categoria": "Education",
       "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8"
-    },
-    {
-      "nome": "Rede Minas (720p)",
-      "tvg-name": "Rede Minas (720p)",
-      "categoria": "Education",
-      "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
     },
     {
       "nome": "Canal FDR (1080p)",
@@ -632,12 +632,6 @@
       "tvg-name": "TV Arapuan (720p)",
       "categoria": "General",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
-    },
-    {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
-      "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -1310,12 +1304,6 @@
       "tvg-name": "Amazon Sat (1080p)",
       "categoria": "Undefined",
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
-    },
-    {
-      "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "categoria": "Undefined",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
     },
     {
       "nome": "L!ke (1080p)",
