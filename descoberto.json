@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-24T13:30:58.776339+00:00",
-  "total_encontrados": 380,
-  "total_https": 289,
-  "total_aprovados": 221,
-  "total_removidos_por_teste": 68,
+  "atualizado_em_utc": "2026-12-24T22:36:36.279434+00:00",
+  "total_encontrados": 356,
+  "total_https": 267,
+  "total_aprovados": 222,
+  "total_removidos_por_teste": 45,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -328,6 +328,12 @@
       "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8"
     },
     {
+      "nome": "Rede Minas (720p)",
+      "tvg-name": "Rede Minas (720p)",
+      "categoria": "Education",
+      "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
+    },
+    {
       "nome": "Canal FDR (1080p)",
       "tvg-name": "Canal FDR (1080p)",
       "categoria": "Education;General",
@@ -520,12 +526,6 @@
       "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8"
     },
     {
-      "nome": "ConecTV Brasil (720p)",
-      "tvg-name": "ConecTV Brasil (720p)",
-      "categoria": "General",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8"
-    },
-    {
       "nome": "Conexao TV (720p)",
       "tvg-name": "Conexao TV (720p)",
       "categoria": "General",
@@ -608,6 +608,12 @@
       "tvg-name": "SOU TV (720p)",
       "categoria": "General",
       "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
+    },
+    {
+      "nome": "TELE 6 (1080p)",
+      "tvg-name": "TELE 6 (1080p)",
+      "categoria": "General",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
     },
     {
       "nome": "TV Aldeia (720p)",
@@ -1054,12 +1060,6 @@
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
     },
     {
-      "nome": "TV A Folha (720p)",
-      "tvg-name": "TV A Folha (720p)",
-      "categoria": "News",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
-    },
-    {
       "nome": "TV Brusque (720p)",
       "tvg-name": "TV Brusque (720p)",
       "categoria": "News",
@@ -1118,6 +1118,12 @@
       "tvg-name": "Plenitude TV (1080p)",
       "categoria": "Religious",
       "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
+    },
+    {
+      "nome": "Rede Gospel (1080p)",
+      "tvg-name": "Rede Gospel (1080p)",
+      "categoria": "Religious",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
     },
     {
       "nome": "RIT TV (1080p)",
@@ -1306,6 +1312,12 @@
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
     },
     {
+      "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "categoria": "Undefined",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
+    },
+    {
       "nome": "L!ke (1080p)",
       "tvg-name": "L!ke (1080p)",
       "categoria": "Undefined",
@@ -1364,12 +1376,6 @@
       "tvg-name": "TV Guara (720p) [Not 24/7]",
       "categoria": "Undefined",
       "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
-    },
-    {
-      "nome": "TV Sul Bahia (320p)",
-      "tvg-name": "TV Sul Bahia (320p)",
-      "categoria": "Undefined",
-      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
     },
     {
       "nome": "TV Vila Real (720p)",
