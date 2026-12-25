@@ -1,7 +1,7 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-25T05:14:55.308138+00:00",
+  "atualizado_em_utc": "2026-12-25T13:21:27.785620+00:00",
   "total_encontrados": 356,
   "total_https": 267,
   "total_aprovados": 223,
@@ -670,6 +670,12 @@
       "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
     },
     {
+      "nome": "TV Guarapari (720p)",
+      "tvg-name": "TV Guarapari (720p)",
+      "categoria": "General",
+      "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8"
+    },
+    {
       "nome": "TV Mais Marica (1080p)",
       "tvg-name": "TV Mais Marica (1080p)",
       "categoria": "General",
@@ -1316,12 +1322,6 @@
       "tvg-name": "Amazon Sat (1080p)",
       "categoria": "Undefined",
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
-    },
-    {
-      "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "categoria": "Undefined",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
     },
     {
       "nome": "L!ke (1080p)",
