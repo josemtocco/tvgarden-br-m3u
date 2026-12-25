@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-25T13:21:27.785620+00:00",
+  "atualizado_em_utc": "2026-12-25T22:37:23.580303+00:00",
   "total_encontrados": 356,
   "total_https": 267,
-  "total_aprovados": 223,
-  "total_removidos_por_teste": 44,
+  "total_aprovados": 220,
+  "total_removidos_por_teste": 47,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -212,12 +212,6 @@
       "tvg-name": "Bem Mais TV (1080p)",
       "categoria": "Culture;Education",
       "url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8"
-    },
-    {
-      "nome": "TVE RS (1080p)",
-      "tvg-name": "TVE RS (1080p)",
-      "categoria": "Culture;Education",
-      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
     },
     {
       "nome": "Unisul TV (720p)",
@@ -638,12 +632,6 @@
       "tvg-name": "TV Alternativa (410p)",
       "categoria": "General",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-    },
-    {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
-      "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -1130,12 +1118,6 @@
       "tvg-name": "Plenitude TV (1080p)",
       "categoria": "Religious",
       "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
-    },
-    {
-      "nome": "Rede Gospel (1080p)",
-      "tvg-name": "Rede Gospel (1080p)",
-      "categoria": "Religious",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
     },
     {
       "nome": "RIT TV (1080p)",
