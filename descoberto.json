@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-24T22:36:36.279434+00:00",
+  "atualizado_em_utc": "2026-12-25T05:14:55.308138+00:00",
   "total_encontrados": 356,
   "total_https": 267,
-  "total_aprovados": 222,
-  "total_removidos_por_teste": 45,
+  "total_aprovados": 223,
+  "total_removidos_por_teste": 44,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -526,6 +526,12 @@
       "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8"
     },
     {
+      "nome": "ConecTV Brasil (720p)",
+      "tvg-name": "ConecTV Brasil (720p)",
+      "categoria": "General",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8"
+    },
+    {
       "nome": "Conexao TV (720p)",
       "tvg-name": "Conexao TV (720p)",
       "categoria": "General",
@@ -634,10 +640,10 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
-      "nome": "TV Arapuan (720p)",
-      "tvg-name": "TV Arapuan (720p)",
+      "nome": "TV Brasil Oeste (720p)",
+      "tvg-name": "TV Brasil Oeste (720p)",
       "categoria": "General",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -662,12 +668,6 @@
       "tvg-name": "TV Difusao (720p)",
       "categoria": "General",
       "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
-    },
-    {
-      "nome": "TV Guarapari (720p)",
-      "tvg-name": "TV Guarapari (720p)",
-      "categoria": "General",
-      "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8"
     },
     {
       "nome": "TV Mais Marica (1080p)",
@@ -722,6 +722,12 @@
       "tvg-name": "TVLatinaSat (720p)",
       "categoria": "General",
       "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8"
+    },
+    {
+      "nome": "TVNBN (720p)",
+      "tvg-name": "TVNBN (720p)",
+      "categoria": "General",
+      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8"
     },
     {
       "nome": "Avatar: A lenda de Aang",
