@@ -1,10 +1,10 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-26T05:13:03.439781+00:00",
-  "total_encontrados": 356,
-  "total_https": 267,
-  "total_aprovados": 223,
+  "atualizado_em_utc": "2026-12-26T12:40:41.963750+00:00",
+  "total_encontrados": 357,
+  "total_https": 268,
+  "total_aprovados": 224,
   "total_removidos_por_teste": 44,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
@@ -37,6 +37,7 @@
     "Entertainment;News",
     "Family",
     "General",
+    "General;Movies;Series",
     "Kids",
     "Legislative",
     "Lifestyle",
@@ -640,12 +641,6 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
-      "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-    },
-    {
       "nome": "TV BRICS Portuguese (1080p)",
       "tvg-name": "TV BRICS Portuguese (1080p)",
       "categoria": "General",
@@ -734,6 +729,12 @@
       "tvg-name": "TVNBN (720p)",
       "categoria": "General",
       "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8"
+    },
+    {
+      "nome": "REDE SBC",
+      "tvg-name": "REDE SBC",
+      "categoria": "General;Movies;Series",
+      "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
     },
     {
       "nome": "Avatar: A lenda de Aang",
@@ -1322,6 +1323,12 @@
       "tvg-name": "Amazon Sat (1080p)",
       "categoria": "Undefined",
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+    },
+    {
+      "nome": "Boas Novas (1080p)",
+      "tvg-name": "Boas Novas (1080p)",
+      "categoria": "Undefined",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
     },
     {
       "nome": "L!ke (1080p)",
