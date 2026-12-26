@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-26T12:40:41.963750+00:00",
+  "atualizado_em_utc": "2026-12-26T21:33:02.221433+00:00",
   "total_encontrados": 357,
   "total_https": 268,
-  "total_aprovados": 224,
-  "total_removidos_por_teste": 44,
+  "total_aprovados": 223,
+  "total_removidos_por_teste": 45,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -34,7 +34,6 @@
     "Entertainment",
     "Entertainment;General",
     "Entertainment;General;Movies;Music",
-    "Entertainment;News",
     "Family",
     "General",
     "General;Movies;Series",
@@ -471,12 +470,6 @@
       "tvg-name": "+MaisUm (720p)",
       "categoria": "Entertainment;General;Movies;Music",
       "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
-    },
-    {
-      "nome": "TV Zoom (720p)",
-      "tvg-name": "TV Zoom (720p)",
-      "categoria": "Entertainment;News",
-      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
     },
     {
       "nome": "The Pet Collective Brazil (720p)",
