@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-27T04:58:43.324011+00:00",
+  "atualizado_em_utc": "2026-12-27T12:53:12.077518+00:00",
   "total_encontrados": 357,
   "total_https": 268,
-  "total_aprovados": 223,
-  "total_removidos_por_teste": 45,
+  "total_aprovados": 225,
+  "total_removidos_por_teste": 43,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -634,10 +634,10 @@
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
     },
     {
-      "nome": "TV Arapuan (720p)",
-      "tvg-name": "TV Arapuan (720p)",
+      "nome": "TV Brasil Oeste (720p)",
+      "tvg-name": "TV Brasil Oeste (720p)",
       "categoria": "General",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -1322,6 +1322,18 @@
       "tvg-name": "Amazon Sat (1080p)",
       "categoria": "Undefined",
       "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+    },
+    {
+      "nome": "Boas Novas (1080p)",
+      "tvg-name": "Boas Novas (1080p)",
+      "categoria": "Undefined",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
+    },
+    {
+      "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
+      "categoria": "Undefined",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
     },
     {
       "nome": "L!ke (1080p)",
