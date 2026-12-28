@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-27T21:58:48.630113+00:00",
+  "atualizado_em_utc": "2026-12-28T05:31:11.944623+00:00",
   "total_encontrados": 357,
   "total_https": 268,
-  "total_aprovados": 221,
-  "total_removidos_por_teste": 47,
+  "total_aprovados": 224,
+  "total_removidos_por_teste": 44,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -388,6 +388,12 @@
       "url": "https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8"
     },
     {
+      "nome": "MTV Pluto TV BR",
+      "tvg-name": "MTV Pluto TV BR",
+      "categoria": "Entertainment",
+      "url": "https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8"
+    },
+    {
       "nome": "MTV Reality (720p)",
       "tvg-name": "MTV Reality (720p)",
       "categoria": "Entertainment",
@@ -566,6 +572,12 @@
       "tvg-name": "RecordTV Sao Paulo (720p)",
       "categoria": "General",
       "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
+    },
+    {
+      "nome": "Rede Brasil (1080p)",
+      "tvg-name": "Rede Brasil (1080p)",
+      "categoria": "General",
+      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
     },
     {
       "nome": "Rede SPTV (360p)",
@@ -944,6 +956,12 @@
       "tvg-name": "Pluto TV Filmes de Luta",
       "categoria": "Movies",
       "url": "https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8"
+    },
+    {
+      "nome": "Pluto TV Filmes Nacionais",
+      "tvg-name": "Pluto TV Filmes Nacionais",
+      "categoria": "Movies",
+      "url": "https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8"
     },
     {
       "nome": "Pluto TV Netmovies",
