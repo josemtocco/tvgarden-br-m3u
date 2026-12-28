@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-28T05:31:11.944623+00:00",
+  "atualizado_em_utc": "2026-12-28T15:56:12.728282+00:00",
   "total_encontrados": 357,
-  "total_https": 268,
-  "total_aprovados": 224,
-  "total_removidos_por_teste": 44,
+  "total_https": 269,
+  "total_aprovados": 226,
+  "total_removidos_por_teste": 43,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -34,6 +34,7 @@
     "Entertainment",
     "Entertainment;General",
     "Entertainment;General;Movies;Music",
+    "Entertainment;News",
     "Family",
     "General",
     "General;Movies;Series",
@@ -472,6 +473,12 @@
       "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
     },
     {
+      "nome": "TV Zoom (720p)",
+      "tvg-name": "TV Zoom (720p)",
+      "categoria": "Entertainment;News",
+      "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
+    },
+    {
       "nome": "The Pet Collective Brazil (720p)",
       "tvg-name": "The Pet Collective Brazil (720p)",
       "categoria": "Family",
@@ -632,6 +639,12 @@
       "tvg-name": "TV Alternativa (410p)",
       "categoria": "General",
       "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+    },
+    {
+      "nome": "TV Arapuan (720p)",
+      "tvg-name": "TV Arapuan (720p)",
+      "categoria": "General",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
     },
     {
       "nome": "TV Brasil Oeste (720p)",
