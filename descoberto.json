@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-29T14:45:22.397067+00:00",
+  "atualizado_em_utc": "2026-12-29T23:16:03.605567+00:00",
   "total_encontrados": 357,
   "total_https": 269,
-  "total_aprovados": 128,
-  "total_removidos_por_teste": 141,
+  "total_aprovados": 127,
+  "total_removidos_por_teste": 142,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -386,12 +386,6 @@
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
     },
     {
-      "nome": "TV Brasil Oeste (720p)",
-      "tvg-name": "TV Brasil Oeste (720p)",
-      "categoria": "General",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
-    },
-    {
       "nome": "TV BRICS Portuguese (1080p)",
       "tvg-name": "TV BRICS Portuguese (1080p)",
       "categoria": "General",
@@ -530,6 +524,12 @@
       "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8"
     },
     {
+      "nome": "Cine Terror BR",
+      "tvg-name": "Cine Terror BR",
+      "categoria": "Movies",
+      "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8"
+    },
+    {
       "nome": "Classique TV (360p)",
       "tvg-name": "Classique TV (360p)",
       "categoria": "Movies",
@@ -600,12 +600,6 @@
       "tvg-name": "SBT News (720p)",
       "categoria": "News",
       "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
-    },
-    {
-      "nome": "TCM 10 HD (1080p)",
-      "tvg-name": "TCM 10 HD (1080p)",
-      "categoria": "News",
-      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8"
     },
     {
       "nome": "Times Brasil (720p)",
