@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-30T13:53:09.137395+00:00",
+  "atualizado_em_utc": "2026-12-30T23:25:17.085437+00:00",
   "total_encontrados": 359,
   "total_https": 271,
-  "total_aprovados": 126,
-  "total_removidos_por_teste": 145,
+  "total_aprovados": 124,
+  "total_removidos_por_teste": 147,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -30,7 +30,6 @@
     "Entertainment;News",
     "General",
     "General;Movies;Series",
-    "General;News",
     "Kids",
     "Legislative",
     "Movies",
@@ -193,12 +192,6 @@
       "tvg-name": "TV Mega Brejo HD (1080i)",
       "categoria": "Entertainment",
       "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
-    },
-    {
-      "nome": "TV+Pet",
-      "tvg-name": "TV+Pet",
-      "categoria": "Entertainment",
-      "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
     },
     {
       "nome": "UMA TV",
@@ -375,12 +368,6 @@
       "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8"
     },
     {
-      "nome": "TV Alternativa (410p)",
-      "tvg-name": "TV Alternativa (410p)",
-      "categoria": "General",
-      "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-    },
-    {
       "nome": "TV Arapuan (720p)",
       "tvg-name": "TV Arapuan (720p)",
       "categoria": "General",
@@ -415,6 +402,12 @@
       "tvg-name": "TV Guarapari (720p)",
       "categoria": "General",
       "url": "https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8"
+    },
+    {
+      "nome": "TV Mais Marica (1080p)",
+      "tvg-name": "TV Mais Marica (1080p)",
+      "categoria": "General",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8"
     },
     {
       "nome": "TV Marajoara (720p)",
@@ -475,12 +468,6 @@
       "tvg-name": "REDE SBC",
       "categoria": "General;Movies;Series",
       "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
-    },
-    {
-      "nome": "NERY TV (360p)",
-      "tvg-name": "NERY TV (360p)",
-      "categoria": "General;News",
-      "url": "https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8"
     },
     {
       "nome": "Avatar: A lenda de Aang",
@@ -597,6 +584,12 @@
       "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
     },
     {
+      "nome": "TCM 10 HD (1080p)",
+      "tvg-name": "TCM 10 HD (1080p)",
+      "categoria": "News",
+      "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8"
+    },
+    {
       "nome": "Times Brasil (720p)",
       "tvg-name": "Times Brasil (720p)",
       "categoria": "News",
@@ -639,12 +632,6 @@
       "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8"
     },
     {
-      "nome": "Fonte TV",
-      "tvg-name": "Fonte TV",
-      "categoria": "Religious",
-      "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
-    },
-    {
       "nome": "Gospel Cartoon (360p)",
       "tvg-name": "Gospel Cartoon (360p)",
       "categoria": "Religious",
@@ -673,6 +660,12 @@
       "tvg-name": "RIT TV (1080p)",
       "categoria": "Religious",
       "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8"
+    },
+    {
+      "nome": "TV Maanaim (720p) [Not 24/7]",
+      "tvg-name": "TV Maanaim (720p) [Not 24/7]",
+      "categoria": "Religious",
+      "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
     },
     {
       "nome": "TV Mana Brasil (1080p)",
@@ -727,12 +720,6 @@
       "tvg-name": "Boas Novas (1080p)",
       "categoria": "Undefined",
       "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
-    },
-    {
-      "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "tvg-name": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "categoria": "Undefined",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
     },
     {
       "nome": "L!ke (1080p)",
