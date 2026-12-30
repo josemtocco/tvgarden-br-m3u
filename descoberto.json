@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-29T23:16:03.605567+00:00",
-  "total_encontrados": 357,
-  "total_https": 269,
-  "total_aprovados": 127,
-  "total_removidos_por_teste": 142,
+  "atualizado_em_utc": "2026-12-30T05:38:34.461234+00:00",
+  "total_encontrados": 358,
+  "total_https": 270,
+  "total_aprovados": 122,
+  "total_removidos_por_teste": 148,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -194,12 +194,6 @@
       "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
     },
     {
-      "nome": "TV+Pet",
-      "tvg-name": "TV+Pet",
-      "categoria": "Entertainment",
-      "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
-    },
-    {
       "nome": "UMA TV",
       "tvg-name": "UMA TV",
       "categoria": "Entertainment",
@@ -284,12 +278,6 @@
       "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
     },
     {
-      "nome": "Demais TV (720p)",
-      "tvg-name": "Demais TV (720p)",
-      "categoria": "General",
-      "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
-    },
-    {
       "nome": "EUTV (1080p)",
       "tvg-name": "EUTV (1080p)",
       "categoria": "General",
@@ -362,28 +350,22 @@
       "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
     },
     {
-      "nome": "TV Aldeia (720p)",
-      "tvg-name": "TV Aldeia (720p)",
-      "categoria": "General",
-      "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8"
-    },
-    {
       "nome": "TV Alianca Catarinense (720p)",
       "tvg-name": "TV Alianca Catarinense (720p)",
       "categoria": "General",
       "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8"
     },
     {
-      "nome": "TV Alternativa (410p)",
-      "tvg-name": "TV Alternativa (410p)",
-      "categoria": "General",
-      "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-    },
-    {
       "nome": "TV Arapuan (720p)",
       "tvg-name": "TV Arapuan (720p)",
       "categoria": "General",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+    },
+    {
+      "nome": "TV Brasil Oeste (720p)",
+      "tvg-name": "TV Brasil Oeste (720p)",
+      "categoria": "General",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -524,12 +506,6 @@
       "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8"
     },
     {
-      "nome": "Cine Terror BR",
-      "tvg-name": "Cine Terror BR",
-      "categoria": "Movies",
-      "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8"
-    },
-    {
       "nome": "Classique TV (360p)",
       "tvg-name": "Classique TV (360p)",
       "categoria": "Movies",
@@ -576,12 +552,6 @@
       "tvg-name": "Canal 38 (720p)",
       "categoria": "News",
       "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8"
-    },
-    {
-      "nome": "Canal Metropolitano de Noticias",
-      "tvg-name": "Canal Metropolitano de Noticias",
-      "categoria": "News",
-      "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
     },
     {
       "nome": "J3NEWS TV",
@@ -680,12 +650,6 @@
       "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8"
     },
     {
-      "nome": "TV Maanaim (720p) [Not 24/7]",
-      "tvg-name": "TV Maanaim (720p) [Not 24/7]",
-      "categoria": "Religious",
-      "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
-    },
-    {
       "nome": "TV Mana Brasil (1080p)",
       "tvg-name": "TV Mana Brasil (1080p)",
       "categoria": "Religious",
@@ -774,6 +738,12 @@
       "tvg-name": "SIC TV (720p)",
       "categoria": "Undefined",
       "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8"
+    },
+    {
+      "nome": "TCM Latin America Brazil (1306p)",
+      "tvg-name": "TCM Latin America Brazil (1306p)",
+      "categoria": "Undefined",
+      "url": "https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8"
     },
     {
       "nome": "TV A Critica (1080p)",
