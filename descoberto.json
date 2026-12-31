@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-31T05:40:04.539914+00:00",
+  "atualizado_em_utc": "2026-12-31T14:06:18.628532+00:00",
   "total_encontrados": 361,
-  "total_https": 273,
-  "total_aprovados": 125,
-  "total_removidos_por_teste": 148,
+  "total_https": 271,
+  "total_aprovados": 130,
+  "total_removidos_por_teste": 141,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -33,6 +33,7 @@
     "General;Movies;Series",
     "General;News",
     "Kids",
+    "Legislative",
     "Movies",
     "Music",
     "News",
@@ -244,6 +245,12 @@
       "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
     },
     {
+      "nome": "Canal UOL (1080p)",
+      "tvg-name": "Canal UOL (1080p)",
+      "categoria": "General",
+      "url": "https://video24.mais.uol.com.br/live/6146.m3u8"
+    },
+    {
       "nome": "Catve FM (720p) [Not 24/7]",
       "tvg-name": "Catve FM (720p) [Not 24/7]",
       "categoria": "General",
@@ -430,6 +437,12 @@
       "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
     },
     {
+      "nome": "TV Metropole (720p) [Not 24/7]",
+      "tvg-name": "TV Metropole (720p) [Not 24/7]",
+      "categoria": "General",
+      "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
+    },
+    {
       "nome": "TV Passo Fundo (720p)",
       "tvg-name": "TV Passo Fundo (720p)",
       "categoria": "General",
@@ -512,6 +525,12 @@
       "tvg-name": "Tooncast Brasil",
       "categoria": "Kids",
       "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
+    },
+    {
+      "nome": "TV Camara (Brazil) (1080p)",
+      "tvg-name": "TV Camara (Brazil) (1080p)",
+      "categoria": "Legislative",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
     {
       "nome": "Adrenalina Pura TV Brazil",
@@ -640,6 +659,12 @@
       "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8"
     },
     {
+      "nome": "Fonte TV",
+      "tvg-name": "Fonte TV",
+      "categoria": "Religious",
+      "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
+    },
+    {
       "nome": "Gospel Cartoon (360p)",
       "tvg-name": "Gospel Cartoon (360p)",
       "categoria": "Religious",
@@ -650,6 +675,12 @@
       "tvg-name": "Gospel Movie TV (360p)",
       "categoria": "Religious",
       "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8"
+    },
+    {
+      "nome": "Plenitude TV (1080p)",
+      "tvg-name": "Plenitude TV (1080p)",
+      "categoria": "Religious",
+      "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
     },
     {
       "nome": "Rede Gospel (1080p)",
