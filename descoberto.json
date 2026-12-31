@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-30T23:25:17.085437+00:00",
-  "total_encontrados": 359,
-  "total_https": 271,
-  "total_aprovados": 124,
-  "total_removidos_por_teste": 147,
+  "atualizado_em_utc": "2026-12-31T05:40:04.539914+00:00",
+  "total_encontrados": 361,
+  "total_https": 273,
+  "total_aprovados": 125,
+  "total_removidos_por_teste": 148,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -15,6 +15,7 @@
     "Animation",
     "Animation;Kids",
     "Animation;Kids;Religious",
+    "Auto",
     "Classic;Series",
     "Comedy",
     "Cooking",
@@ -30,13 +31,14 @@
     "Entertainment;News",
     "General",
     "General;Movies;Series",
+    "General;News",
     "Kids",
-    "Legislative",
     "Movies",
     "Music",
     "News",
     "Outdoor;Sports",
     "Religious",
+    "Science",
     "Series",
     "Shop",
     "Sports",
@@ -66,6 +68,12 @@
       "tvg-name": "Kuriakos Kids (1080p)",
       "categoria": "Animation;Kids;Religious",
       "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
+    },
+    {
+      "nome": "Discovery Turbo Latin America Brazil (720p)",
+      "tvg-name": "Discovery Turbo Latin America Brazil (720p)",
+      "categoria": "Auto",
+      "url": "https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8"
     },
     {
       "nome": "AWTV (1080p) [Geo-blocked]",
@@ -194,6 +202,12 @@
       "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
     },
     {
+      "nome": "TV+Pet",
+      "tvg-name": "TV+Pet",
+      "categoria": "Entertainment",
+      "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
+    },
+    {
       "nome": "UMA TV",
       "tvg-name": "UMA TV",
       "categoria": "Entertainment",
@@ -228,12 +242,6 @@
       "tvg-name": "Araruna TV (614p)",
       "categoria": "General",
       "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-    },
-    {
-      "nome": "Canal UOL (1080p)",
-      "tvg-name": "Canal UOL (1080p)",
-      "categoria": "General",
-      "url": "https://video24.mais.uol.com.br/live/6146.m3u8"
     },
     {
       "nome": "Catve FM (720p) [Not 24/7]",
@@ -368,6 +376,12 @@
       "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8"
     },
     {
+      "nome": "TV Alternativa (410p)",
+      "tvg-name": "TV Alternativa (410p)",
+      "categoria": "General",
+      "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+    },
+    {
       "nome": "TV Arapuan (720p)",
       "tvg-name": "TV Arapuan (720p)",
       "categoria": "General",
@@ -414,12 +428,6 @@
       "tvg-name": "TV Marajoara (720p)",
       "categoria": "General",
       "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
-    },
-    {
-      "nome": "TV Metropole (720p) [Not 24/7]",
-      "tvg-name": "TV Metropole (720p) [Not 24/7]",
-      "categoria": "General",
-      "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
     },
     {
       "nome": "TV Passo Fundo (720p)",
@@ -470,6 +478,12 @@
       "url": "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
     },
     {
+      "nome": "NERY TV (360p)",
+      "tvg-name": "NERY TV (360p)",
+      "categoria": "General;News",
+      "url": "https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8"
+    },
+    {
       "nome": "Avatar: A lenda de Aang",
       "tvg-name": "Avatar: A lenda de Aang",
       "categoria": "Kids",
@@ -498,12 +512,6 @@
       "tvg-name": "Tooncast Brasil",
       "categoria": "Kids",
       "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
-    },
-    {
-      "nome": "TV Camara (Brazil) (1080p)",
-      "tvg-name": "TV Camara (Brazil) (1080p)",
-      "categoria": "Legislative",
-      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
     },
     {
       "nome": "Adrenalina Pura TV Brazil",
@@ -644,12 +652,6 @@
       "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8"
     },
     {
-      "nome": "Plenitude TV (1080p)",
-      "tvg-name": "Plenitude TV (1080p)",
-      "categoria": "Religious",
-      "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
-    },
-    {
       "nome": "Rede Gospel (1080p)",
       "tvg-name": "Rede Gospel (1080p)",
       "categoria": "Religious",
@@ -690,6 +692,12 @@
       "tvg-name": "TV Universal (480p)",
       "categoria": "Religious",
       "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8"
+    },
+    {
+      "nome": "Discovery Science Latin America Brazil (720p)",
+      "tvg-name": "Discovery Science Latin America Brazil (720p)",
+      "categoria": "Science",
+      "url": "https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8"
     },
     {
       "nome": "TV Series (480p)",
