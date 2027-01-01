@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2026-12-31T23:17:39.000135+00:00",
+  "atualizado_em_utc": "2027-01-01T05:58:51.171208+00:00",
   "total_encontrados": 361,
   "total_https": 271,
-  "total_aprovados": 133,
-  "total_removidos_por_teste": 138,
+  "total_aprovados": 131,
+  "total_removidos_por_teste": 140,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -275,6 +275,12 @@
       "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8"
     },
     {
+      "nome": "ConecTV Brasil (720p)",
+      "tvg-name": "ConecTV Brasil (720p)",
+      "categoria": "General",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8"
+    },
+    {
       "nome": "Conexao TV (720p)",
       "tvg-name": "Conexao TV (720p)",
       "categoria": "General",
@@ -539,34 +545,16 @@
       "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8"
     },
     {
-      "nome": "Cine Terror BR",
-      "tvg-name": "Cine Terror BR",
-      "categoria": "Movies",
-      "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8"
-    },
-    {
       "nome": "Classique TV (360p)",
       "tvg-name": "Classique TV (360p)",
       "categoria": "Movies",
       "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8"
     },
     {
-      "nome": "Filmes Suspense",
-      "tvg-name": "Filmes Suspense",
-      "categoria": "Movies",
-      "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8"
-    },
-    {
       "nome": "MyTime Movie Network (Brazil) (720p)",
       "tvg-name": "MyTime Movie Network (Brazil) (720p)",
       "categoria": "Movies",
       "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
-    },
-    {
-      "nome": "Pluto TV Filmes de Luta",
-      "tvg-name": "Pluto TV Filmes de Luta",
-      "categoria": "Movies",
-      "url": "https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8"
     },
     {
       "nome": "KpopTV Play (720p)",
