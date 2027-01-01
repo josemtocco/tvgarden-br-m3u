@@ -1,7 +1,7 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2027-01-01T14:50:35.163762+00:00",
+  "atualizado_em_utc": "2027-01-01T23:24:18.425431+00:00",
   "total_encontrados": 361,
   "total_https": 271,
   "total_aprovados": 129,
@@ -26,7 +26,6 @@
     "Education",
     "Education;General",
     "Entertainment",
-    "Entertainment;General",
     "Entertainment;General;Movies;Music",
     "Entertainment;News",
     "General",
@@ -213,12 +212,6 @@
       "tvg-name": "UMA TV",
       "categoria": "Entertainment",
       "url": "https://umatv.nuvemplay.live/hls/stream.m3u8"
-    },
-    {
-      "nome": "NTV (Brazil) (720p)",
-      "tvg-name": "NTV (Brazil) (720p)",
-      "categoria": "Entertainment;General",
-      "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
     },
     {
       "nome": "+MaisUm (720p)",
@@ -621,6 +614,12 @@
       "tvg-name": "Times Brasil (720p)",
       "categoria": "News",
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
+    },
+    {
+      "nome": "TV Brusque (720p)",
+      "tvg-name": "TV Brusque (720p)",
+      "categoria": "News",
+      "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
     },
     {
       "nome": "TVideoNews (720p) [Not 24/7]",
