@@ -1,11 +1,11 @@
 {
   "fonte": "https://tvgarden.world/tv/br",
   "fonte_dados": "https://iptv-org.github.io/iptv/countries/br.m3u",
-  "atualizado_em_utc": "2027-01-01T23:24:18.425431+00:00",
-  "total_encontrados": 361,
-  "total_https": 271,
-  "total_aprovados": 129,
-  "total_removidos_por_teste": 142,
+  "atualizado_em_utc": "2027-01-02T05:29:11.171192+00:00",
+  "total_encontrados": 305,
+  "total_https": 244,
+  "total_aprovados": 136,
+  "total_removidos_por_teste": 108,
   "arquivos_gerados_na_raiz": [
     "lista.m3u",
     "descoberto.json",
@@ -130,6 +130,12 @@
       "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8"
     },
     {
+      "nome": "Canal Educacao (720p)",
+      "tvg-name": "Canal Educacao (720p)",
+      "categoria": "Education",
+      "url": "https://canaleducacao-stream.ebc.com.br/index.m3u8"
+    },
+    {
       "nome": "ISTV (Brazil) (720p) [Not 24/7]",
       "tvg-name": "ISTV (Brazil) (720p) [Not 24/7]",
       "categoria": "Education",
@@ -164,6 +170,12 @@
       "tvg-name": "Conecta Mais TV (720p)",
       "categoria": "Entertainment",
       "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8"
+    },
+    {
+      "nome": "Elemental Channel",
+      "tvg-name": "Elemental Channel",
+      "categoria": "Entertainment",
+      "url": "https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8"
     },
     {
       "nome": "ElyTV (360p)",
@@ -262,10 +274,10 @@
       "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8"
     },
     {
-      "nome": "COM Brasil (720p)",
-      "tvg-name": "COM Brasil (720p)",
+      "nome": "COM Brasil (1080p) [Not 24/7]",
+      "tvg-name": "COM Brasil (1080p) [Not 24/7]",
       "categoria": "General",
-      "url": "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8"
+      "url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8"
     },
     {
       "nome": "ConecTV Brasil (720p)",
@@ -314,6 +326,12 @@
       "tvg-name": "RBATV (720p)",
       "categoria": "General",
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
+    },
+    {
+      "nome": "Record",
+      "tvg-name": "Record",
+      "categoria": "General",
+      "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8"
     },
     {
       "nome": "RecordTV Sao Paulo (720p)",
@@ -386,6 +404,12 @@
       "tvg-name": "TV Arapuan (720p)",
       "categoria": "General",
       "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+    },
+    {
+      "nome": "TV Brasil Oeste (720p)",
+      "tvg-name": "TV Brasil Oeste (720p)",
+      "categoria": "General",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
     },
     {
       "nome": "TV BRICS Portuguese (1080p)",
@@ -520,6 +544,12 @@
       "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
     },
     {
+      "nome": "Canal Gov (720p)",
+      "tvg-name": "Canal Gov (720p)",
+      "categoria": "Legislative",
+      "url": "https://canalgov-stream.ebc.com.br/index.m3u8"
+    },
+    {
       "nome": "TV Camara (Brazil) (1080p)",
       "tvg-name": "TV Camara (Brazil) (1080p)",
       "categoria": "Legislative",
@@ -586,6 +616,12 @@
       "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
     },
     {
+      "nome": "CNN Brasil (720p)",
+      "tvg-name": "CNN Brasil (720p)",
+      "categoria": "News",
+      "url": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8"
+    },
+    {
       "nome": "J3NEWS TV",
       "tvg-name": "J3NEWS TV",
       "categoria": "News",
@@ -614,12 +650,6 @@
       "tvg-name": "Times Brasil (720p)",
       "categoria": "News",
       "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-    },
-    {
-      "nome": "TV Brusque (720p)",
-      "tvg-name": "TV Brusque (720p)",
-      "categoria": "News",
-      "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
     },
     {
       "nome": "TVideoNews (720p) [Not 24/7]",
@@ -760,6 +790,12 @@
       "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8"
     },
     {
+      "nome": "Play TV (Brazil) (720p)",
+      "tvg-name": "Play TV (Brazil) (720p)",
+      "categoria": "Undefined",
+      "url": "https://isaocorp.cloudecast.com/playtv/index.m3u8"
+    },
+    {
       "nome": "Rede Meio Norte (720p)",
       "tvg-name": "Rede Meio Norte (720p)",
       "categoria": "Undefined",
@@ -806,6 +842,12 @@
       "tvg-name": "TV Clube (720p)",
       "categoria": "Undefined",
       "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8"
+    },
+    {
+      "nome": "TV Globo Sao Paulo (720p)",
+      "tvg-name": "TV Globo Sao Paulo (720p)",
+      "categoria": "Undefined",
+      "url": "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8"
     },
     {
       "nome": "TV Guara (720p) [Not 24/7]",
